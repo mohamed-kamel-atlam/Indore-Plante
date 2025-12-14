@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+html {
+  @apply scroll-smooth;
+}
+
+section {
+  @apply py-20 md:py-28;
+}
+
+.active {
+  @apply text-yellow-500;
+}
+
+h1 {
+  @apply text-3xl md:text-4xl xl:text-5xl font-bold;
+}
+
+.btn {
+  @apply border border-yellow-500 rounded-md cursor-pointer bg-yellow-500 px-5 py-2 duration-300;
+}
+
+.btn span {
+  @apply font-bold;
+}
+
+.btn:hover {
+  @apply opacity-90;
+}
+
+.btn_outline {
+  @apply bg-transparent;
+}
+
+.btn_outline:hover {
+  @apply bg-yellow-500;
+}
+
+.social-icon {
+  @apply text-slate-300 cursor-pointer duration-300;
+}
+
+.social-icon:hover {
+  @apply text-yellow-500;
+}
+
+@keyframes translate-y {
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes rotating {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scale-bounce {
+  0%, 100% { transform: scale(0.8); }
+  50% { transform: scale(1.2); }
+}
+
+.populer-cart:hover img {
+  @apply -top-8;
+}
+
+.swiper-pagination span {
+  @apply bg-green-500 w-3 h-3;
+}
